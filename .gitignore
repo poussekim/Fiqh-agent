@@ -1,0 +1,86 @@
+# ============================================================================
+# .gitignore — Agent de jurisprudence (fiqh)
+# Protège les secrets, la base de données et les artefacts locaux.
+# ============================================================================
+
+# Secrets — JAMAIS commités
+.env
+.env.*
+!.env.example
+
+# Base de données & index (régénérables)
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+
+# Logs
+*.log
+logs/
+
+# Processus / PID
+*.pid
+
+# Artefacts Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Modèles & caches locaux
+models/
+*.bin
+*.gguf
+.cache/
+
+# Ollama local
+ollama/
+ollama-server.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.save
+
+# Tests temporaires
+scripts/_tmp/
+
+# ============================================================================
+# Fichiers de test & diagnostic (non nécessaires dans le dépôt public)
+# ============================================================================
+
+# Scripts de test à la racine
+test_*.py
+warmup_test.py
+diag_block.py
+
+# Artefacts de test / résultats JSON temporaires
+ask_result.json
+ask_response.json
+ask_test*.json
+llm_direct_test.json
+*.txt
+!requirements.txt
+
+# Scripts de diagnostic / benchmark (développement interne)
+scripts/inspect_*.py
+scripts/bench_*.py
+scripts/calib_*.py
+scripts/compare_*.py
+scripts/debug_*.py
+scripts/final_*.json
+scripts/isolation3_*.txt
+scripts/make_*.py
+scripts/micro_*.py
+scripts/ollama_*.py
+scripts/restart_*.sh
+scripts/show_*.py
+scripts/smoke_*.py
+scripts/test_*.py
+scripts/verify*.py
+scripts/verify*.txt
+scripts/verify*.json
+scripts/*.png

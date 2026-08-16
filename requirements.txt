@@ -1,0 +1,28 @@
+# ============================================================================
+#  requirements.txt — Agent de jurisprudence (fiqh) arabe/français
+#
+#  Dépendances Python directes du projet. Versions figées et testées ensemble
+#  (Python 3.12). Installez avec :
+#      pip install -r requirements.txt
+#
+#  Note CPU : sentence-transformers tire torch (CPU) automatiquement.
+#  Sur un serveur distant sans GPU, torch-cpu est suffisant.
+# ============================================================================
+
+# --- Serveur web ------------------------------------------------------------
+Flask==3.1.3
+
+# --- RAG : recherche hybride (BM25 + embeddings) ----------------------------
+rank-bm25==0.2.2
+sentence-transformers==5.7.0
+faiss-cpu==1.15.0
+numpy==2.5.1
+
+# --- Appels HTTP (API DeepSeek, Ollama) -------------------------------------
+requests==2.34.2
+
+# --- Collecte / scraping des hadiths ----------------------------------------
+beautifulsoup4==4.15.0
+
+# --- Scripts de benchmark / graphiques --------------------------------------
+matplotlib==3.11.1

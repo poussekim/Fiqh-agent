@@ -1,0 +1,146 @@
+{
+ "version": 2,
+ "history": [
+  {
+   "ts": 1786313496.5379639,
+   "q": "Comment faire les ablutions avant la prière ? ما هي شروط صحة الوضوء؟",
+   "a": "[Erreur LLM : 401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions]",
+   "used_sids": [
+    6264,
+    8386,
+    3368,
+    65080,
+    8375
+   ],
+   "model": "deepseek-v4-flash"
+  },
+  {
+   "ts": 1786313642.2536016,
+   "q": "Quelles sont les conditions de la prière ? ما هي شروط الصلاة؟",
+   "a": "[Erreur LLM : 401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions]",
+   "used_sids": [
+    5216,
+    8281,
+    10902,
+    8280,
+    10901
+   ],
+   "model": "deepseek-v4-flash"
+  },
+  {
+   "ts": 1786313832.7675264,
+   "q": "Quelles sont les conditions de validité de la prière ?",
+   "a": "⚠️ Mode dégradé — réponse IA indisponible.\nCause : la clé API DeepSeek est manquante ou invalide (erreur 401/403). Le LLM local (Ollama) n'a pas pu prendre le relais (clé API manquante ou LLM indisponible).\nAucune réponse générée par IA pour éviter toute hallucination.\n\nHadiths autorisés récupérés pour inspection :\n  • 5216 — ʽÂ’ishah (qu’Allah l’agrée) relate : « Le Messager d'Allah (sur lui la paix et le salut) commençait la prière en prononçant le Takbîr et en récitant : {( La louange est à Allah, Seigneur de l'univers )}. Quand il s'inclinait, il ne levait pas la tête et ne la baissait pas, mais se… (المراجع تيسير العلام، للبسام، الناشر: مكتبة الصحابة، الأمارات - مكتبة التابعين، القاهرة، الطبعة العاشرة، 1426هـ - 2006 م. تنبيه الأفهام، للعثيمين، طبعة مكتبة الصحابة، الامارات، مكتبة التابعين، القاهرة، الطبعة الأولى 1426هـ. صحيح البخاري، لأبي عبد الله محمد بن إسماعيل البخاري، تحقيق محمد زهير بن ناصر الناصر، الناشر: دار طوق النجاة، الطبعة: الأولى 1422هـ. صحيح مسلم، المحقق: محمد فؤاد عبد الباقي، الناشر: دار إحياء التراث العربي – بيروت. تأسيس الأحكام، لأحمد بن يحيى النجمي، دار المنهاج، القاهرة، مصر، الطبعة الأولى. الموسوعة الفقهية الكويتية، وزارة الأوقاف والشئون الإسلامية، الكويت.)\n  • 8281 — J'ai prié avec le Messager d’Allah (sur lui la paix et le salut) une nuit. Il récita la sourate : « La Vache ». A chaque fois qu’il passait par un verset mentionnant la miséricorde, il s’arrêtait pour invoquer et à chaque fois qu’il passait par un verset mentionnant le châtiment, il… (المراجع مسند الإمام أحمد بن حنبل، تحقيق: شعيب الأرنؤوط - عادل مرشد، وآخرون، نشر: مؤسسة الرسالة، الطبعة: الأولى، 1421هـ - 2001م. سنن أبي داود، تحقيق: محمد محيي الدين عبد الحميد، نشر: المكتبة العصرية، صيدا – بيروت. السنن الصغرى للنسائي \"المجتبى\"، تحقيق: عبد الفتاح أبو غدة، نشر: مكتب المطبوعات الإسلامية – حلب، الطبعة: الثانية، 1406ه – 1986م. مختار الصحاح، لزين الدين أبو عبد الله محمد بن أبي بكر بن عبد القادر الحنفي الرازي، تحقيق: يوسف الشيخ محمد، نشر: المكتبة العصرية - الدار النموذجية، بيروت – صيدا، لطبعة: الخامسة، 1420هـ / 1999م. صحيح أبي داود، لمحمد ناصر الدين بن الحاج نوح بن نجاتي بن آدم الأشقودري الألباني، الناشر: مؤسسة غراس للنشر والتوزيع، الكويت، الطبعة: الأولى، 1423 هـ - 2002 م. المصباح المنير في غريب الشرح الكبير، لأحمد بن محمد بن علي الفيومي، الناشر: المكتبة العلمية – بيروت. مرقاة المفاتيح شرح مشكاة المصابيح، لعلي بن سلطان الملا الهروي القاري، الناشر: دار الفكر، بيروت – لبنان، الطبعة: الأولى، 1422هـ - 2002م. نيل الأوطار، لمحمد بن علي بن محمد بن عبد الله الشوكاني اليمني، تحقيق: عصام الدين الصبابطي، الناشر: دار الحديث، مصر، الطبعة: الأولى، 1413هـ - 1993م. صفات الله عز وجل الواردة في الكتاب والسنة: علوي بن عبد القادر السَّقَّاف دار الهجرة الطبعة : الثالثة ، 1426 هـ - 2006 م.)\n  • 10902 — La parole de Abû Ḥumayd As-Sâ'idî au milieu de dix Compagnons du Messager d'Allah (sur lui la paix et le salut) dont Abû Qatâdah : « Je vais vous enseigner la façon de prier du Prophète (sur lui la paix et le salut) ! » (المراجع السنن، لأبي داود سليمان بن الأشعث أبو داود السجستاني الأزدي، دار الفكر، تحقيق : محمد محيي الدين عبد الحميد. (سنن الترمذي) لأبي عيسى محمد بن عيسى الترمذي، تحقيق: بشار عواد معروف، دار الغرب الإسلامي – بيروت. السنن، لابن ماجة أبو عبد الله محمد بن يزيد القزويني، تعليق: محمود خليل، مكتبة أبي المعاطي . مسند أحمد بن حنبل، لأبي عبد الله أحمد بن محمد بن حنبل، تحقيق أبو المعاطي النوري، عالم الكتب. إرواء الغليل في تخريج أحاديث منار السبيل، محمد ناصر الدين الألباني،المكتب الإسلامي – بيروت، الثانية -1405هـ. تسهيل الإلمام بفقه الأحاديث من بلوغ المرام، شرحه الشيخ د. صالح بن فوزان الفوزان، اعتنى بإخراجه: عبد السلام السليمان،ط 1 ، 1427ه/2006م. توضيح الأحكام من بلوغ المرام، لعبدالله بن عبد الرحمن البسام ، مكتبة الأسدي، مكة، ط الخامسة 1423هـ. منحة العلام في شرح بلوغ المرام، تأليف: عبد الله بن صالح الفوزان، ط 1، 1427هـ، دار ابن الجوزي.)\n  • 8280 — Ô Allah ! Pardonne-moi pour ce que j’ai accompli et ce que j’accomplirai, pour ce que j’ai accompli en privé et ce que j’ai accompli en public, pour mes excès et pour ce que tu connais mieux que moi ! Tu es Celui qui avance les choses et Celui qui les recule ! Il n’y a aucune divinité… (المراجع صحيح مسلم، تحقيق: محمد فؤاد عبد الباقي، نشر: دار إحياء التراث العربي – بيروت. مرقاة المفاتيح شرح مشكاة المصابيح، لعلي بن سلطان الملا الهروي القاري، الناشر: دار الفكر، بيروت – لبنان، الطبعة: الأولى، 1422هـ - 2002م. كشف المشكل من حديث الصحيحين، لجمال الدين أبي الفرج عبد الرحمن بن علي بن محمد الجوزي، المحقق: علي حسين البواب، الناشر: دار الوطن – الرياض. المنهاج شرح صحيح مسلم بن الحجاج، للنووي، نشر: دار إحياء التراث العربي – بيروت، الطبعة: الثانية، 1392ه. حادي الأرواح إلى بلاد الأفراح، لمحمد بن أبي بكر بن أيوب بن سعد شمس الدين ابن قيم الجوزية، الناشر: مطبعة المدني، القاهرة. نيل الأوطار، لمحمد بن علي بن محمد بن عبد الله الشوكاني اليمني، تحقيق: عصام الدين الصبابطي، الناشر: دار الحديث، مصر، الطبعة: الأولى، 1413هـ - 1993م. صفات الله عز وجل الواردة في الكتاب والسنة : علوي بن عبد القادر السَّقَّاف دار الهجرة الطبعة: الثالثة ، 1426 هـ - 2006 م.)\n  • 10901 — Le récit de celui qui porte préjudice à sa prière selon la version de Rifâ’ah (qu’Allah l’agrée). (المراجع مسند أحمد، تحقيق شعيب الأرنؤوط، الناشر: مؤسسة الرسالة الطبعة الأولى ، 1421 هـ - 2001 م. سنن أبي داود، للإمام أبي داود تحقيق: محمد محيي الدين عبد الحميد، الناشر: المكتبة العصرية، صيدا - بيروت. سنن الدارمي، تحقيق: حسين سليم أسد الداراني، ط1، دار المغني للنشر والتوزيع، المملكة العربية السعودية، 1412هـ. توضيح الأحكام من بلوغ المرام، لعبدالله بن عبد الرحمن البسام، مكتبة الأسدي، مكة، ط الخامسة 1423هـ. تيسير العلام، للبسام الناشر: مكتبة الصحابة، الأمارات- مكتبة التابعين، القاهرة الطبعة- العاشرة، 1426هـ - 2006 م . سنن النسائي، مكتب المطبوعات الإسلامية - حلب، الطبعة الثانية، 1406هـ. صحيح الجامع الصغير وزيادته، للألباني، ط3، المكتب الإسلامي، بيروت، 1408هـ. بلوغ المرام من أدلة الأحكام، لابن حجر، دار القبس للنشر والتوزيع، الرياض- المملكة العربية السعودية الطبعة الأولى، 1435 هـ - 2014 م.)",
+   "used_sids": [
+    5216,
+    8281,
+    10902,
+    8280,
+    10901
+   ],
+   "model": "deepseek-v4-flash"
+  },
+  {
+   "ts": 1786314062.29759,
+   "q": "Quelles sont les conditions de validité de la prière ? ما هي شروط الصلاة؟",
+   "a": "[Réponse vide de l'API]",
+   "used_sids": [
+    5216,
+    8281,
+    10902,
+    8280,
+    10901
+   ],
+   "model": "deepseek-v4-flash"
+  },
+  {
+   "ts": 1786314294.232382,
+   "q": "Quelles sont les conditions de validité de la prière ? ما هي شروط الصلاة؟",
+   "a": "## الإجابة بالعربية\n\nيُطلق الفقهاء على ما تتوقف عليه صحة الصلاة اسم «الشروط» (ما يسبق الصلاة) و«الأركان» (ما كان داخل الصلاة) و«الواجبات». والأحاديث",
+   "used_sids": [
+    5216,
+    8281,
+    10902,
+    8280,
+    10901
+   ],
+   "model": "deepseek-v4-flash"
+  },
+  {
+   "ts": 1786314540.6053817,
+   "q": "Quelles sont les conditions de validité de la prière ? ما هي شروط الصلاة؟",
+   "a": "⚠️ Mode dégradé — réponse IA indisponible.\nCause : erreur LLM : l'API a renvoyé un contenu vide (budget de raisonnement épuisé avant l'émission de la réponse). Le LLM local (Ollama) n'a pas pu prendre le relais (clé API manquante ou LLM indisponible).\nAucune réponse générée par IA pour éviter toute hallucination.\n\nHadiths autorisés récupérés pour inspection :\n  • 5216 — ʽÂ’ishah (qu’Allah l’agrée) relate : « Le Messager d'Allah (sur lui la paix et le salut) commençait la prière en prononçant le Takbîr et en récitant : {( La louange est à Allah, Seigneur de l'univers )}. Quand il s'inclinait, il ne levait pas la tête et ne la baissait pas, mais se… (المراجع تيسير العلام، للبسام، الناشر: مكتبة الصحابة، الأمارات - مكتبة التابعين، القاهرة، الطبعة العاشرة، 1426هـ - 2006 م. تنبيه الأفهام، للعثيمين، طبعة مكتبة الصحابة، الامارات، مكتبة التابعين، القاهرة، الطبعة الأولى 1426هـ. صحيح البخاري، لأبي عبد الله محمد بن إسماعيل البخاري، تحقيق محمد زهير بن ناصر الناصر، الناشر: دار طوق النجاة، الطبعة: الأولى 1422هـ. صحيح مسلم، المحقق: محمد فؤاد عبد الباقي، الناشر: دار إحياء التراث العربي – بيروت. تأسيس الأحكام، لأحمد بن يحيى النجمي، دار المنهاج، القاهرة، مصر، الطبعة الأولى. الموسوعة الفقهية الكويتية، وزارة الأوقاف والشئون الإسلامية، الكويت.)\n  • 8281 — J'ai prié avec le Messager d’Allah (sur lui la paix et le salut) une nuit. Il récita la sourate : « La Vache ». A chaque fois qu’il passait par un verset mentionnant la miséricorde, il s’arrêtait pour invoquer et à chaque fois qu’il passait par un verset mentionnant le châtiment, il… (المراجع مسند الإمام أحمد بن حنبل، تحقيق: شعيب الأرنؤوط - عادل مرشد، وآخرون، نشر: مؤسسة الرسالة، الطبعة: الأولى، 1421هـ - 2001م. سنن أبي داود، تحقيق: محمد محيي الدين عبد الحميد، نشر: المكتبة العصرية، صيدا – بيروت. السنن الصغرى للنسائي \"المجتبى\"، تحقيق: عبد الفتاح أبو غدة، نشر: مكتب المطبوعات الإسلامية – حلب، الطبعة: الثانية، 1406ه – 1986م. مختار الصحاح، لزين الدين أبو عبد الله محمد بن أبي بكر بن عبد القادر الحنفي الرازي، تحقيق: يوسف الشيخ محمد، نشر: المكتبة العصرية - الدار النموذجية، بيروت – صيدا، لطبعة: الخامسة، 1420هـ / 1999م. صحيح أبي داود، لمحمد ناصر الدين بن الحاج نوح بن نجاتي بن آدم الأشقودري الألباني، الناشر: مؤسسة غراس للنشر والتوزيع، الكويت، الطبعة: الأولى، 1423 هـ - 2002 م. المصباح المنير في غريب الشرح الكبير، لأحمد بن محمد بن علي الفيومي، الناشر: المكتبة العلمية – بيروت. مرقاة المفاتيح شرح مشكاة المصابيح، لعلي بن سلطان الملا الهروي القاري، الناشر: دار الفكر، بيروت – لبنان، الطبعة: الأولى، 1422هـ - 2002م. نيل الأوطار، لمحمد بن علي بن محمد بن عبد الله الشوكاني اليمني، تحقيق: عصام الدين الصبابطي، الناشر: دار الحديث، مصر، الطبعة: الأولى، 1413هـ - 1993م. صفات الله عز وجل الواردة في الكتاب والسنة: علوي بن عبد القادر السَّقَّاف دار الهجرة الطبعة : الثالثة ، 1426 هـ - 2006 م.)\n  • 10902 — La parole de Abû Ḥumayd As-Sâ'idî au milieu de dix Compagnons du Messager d'Allah (sur lui la paix et le salut) dont Abû Qatâdah : « Je vais vous enseigner la façon de prier du Prophète (sur lui la paix et le salut) ! » (المراجع السنن، لأبي داود سليمان بن الأشعث أبو داود السجستاني الأزدي، دار الفكر، تحقيق : محمد محيي الدين عبد الحميد. (سنن الترمذي) لأبي عيسى محمد بن عيسى الترمذي، تحقيق: بشار عواد معروف، دار الغرب الإسلامي – بيروت. السنن، لابن ماجة أبو عبد الله محمد بن يزيد القزويني، تعليق: محمود خليل، مكتبة أبي المعاطي . مسند أحمد بن حنبل، لأبي عبد الله أحمد بن محمد بن حنبل، تحقيق أبو المعاطي النوري، عالم الكتب. إرواء الغليل في تخريج أحاديث منار السبيل، محمد ناصر الدين الألباني،المكتب الإسلامي – بيروت، الثانية -1405هـ. تسهيل الإلمام بفقه الأحاديث من بلوغ المرام، شرحه الشيخ د. صالح بن فوزان الفوزان، اعتنى بإخراجه: عبد السلام السليمان،ط 1 ، 1427ه/2006م. توضيح الأحكام من بلوغ المرام، لعبدالله بن عبد الرحمن البسام ، مكتبة الأسدي، مكة، ط الخامسة 1423هـ. منحة العلام في شرح بلوغ المرام، تأليف: عبد الله بن صالح الفوزان، ط 1، 1427هـ، دار ابن الجوزي.)\n  • 8280 — Ô Allah ! Pardonne-moi pour ce que j’ai accompli et ce que j’accomplirai, pour ce que j’ai accompli en privé et ce que j’ai accompli en public, pour mes excès et pour ce que tu connais mieux que moi ! Tu es Celui qui avance les choses et Celui qui les recule ! Il n’y a aucune divinité… (المراجع صحيح مسلم، تحقيق: محمد فؤاد عبد الباقي، نشر: دار إحياء التراث العربي – بيروت. مرقاة المفاتيح شرح مشكاة المصابيح، لعلي بن سلطان الملا الهروي القاري، الناشر: دار الفكر، بيروت – لبنان، الطبعة: الأولى، 1422هـ - 2002م. كشف المشكل من حديث الصحيحين، لجمال الدين أبي الفرج عبد الرحمن بن علي بن محمد الجوزي، المحقق: علي حسين البواب، الناشر: دار الوطن – الرياض. المنهاج شرح صحيح مسلم بن الحجاج، للنووي، نشر: دار إحياء التراث العربي – بيروت، الطبعة: الثانية، 1392ه. حادي الأرواح إلى بلاد الأفراح، لمحمد بن أبي بكر بن أيوب بن سعد شمس الدين ابن قيم الجوزية، الناشر: مطبعة المدني، القاهرة. نيل الأوطار، لمحمد بن علي بن محمد بن عبد الله الشوكاني اليمني، تحقيق: عصام الدين الصبابطي، الناشر: دار الحديث، مصر، الطبعة: الأولى، 1413هـ - 1993م. صفات الله عز وجل الواردة في الكتاب والسنة : علوي بن عبد القادر السَّقَّاف دار الهجرة الطبعة: الثالثة ، 1426 هـ - 2006 م.)\n  • 10901 — Le récit de celui qui porte préjudice à sa prière selon la version de Rifâ’ah (qu’Allah l’agrée). (المراجع مسند أحمد، تحقيق شعيب الأرنؤوط، الناشر: مؤسسة الرسالة الطبعة الأولى ، 1421 هـ - 2001 م. سنن أبي داود، للإمام أبي داود تحقيق: محمد محيي الدين عبد الحميد، الناشر: المكتبة العصرية، صيدا - بيروت. سنن الدارمي، تحقيق: حسين سليم أسد الداراني، ط1، دار المغني للنشر والتوزيع، المملكة العربية السعودية، 1412هـ. توضيح الأحكام من بلوغ المرام، لعبدالله بن عبد الرحمن البسام، مكتبة الأسدي، مكة، ط الخامسة 1423هـ. تيسير العلام، للبسام الناشر: مكتبة الصحابة، الأمارات- مكتبة التابعين، القاهرة الطبعة- العاشرة، 1426هـ - 2006 م . سنن النسائي، مكتب المطبوعات الإسلامية - حلب، الطبعة الثانية، 1406هـ. صحيح الجامع الصغير وزيادته، للألباني، ط3، المكتب الإسلامي، بيروت، 1408هـ. بلوغ المرام من أدلة الأحكام، لابن حجر، دار القبس للنشر والتوزيع، الرياض- المملكة العربية السعودية الطبعة الأولى، 1435 هـ - 2014 م.)",
+   "used_sids": [
+    5216,
+    8281,
+    10902,
+    8280,
+    10901
+   ],
+   "model": "deepseek-v4-flash"
+  },
+  {
+   "ts": 1786385847.671086,
+   "q": "Quelle est la règle de la prière en voyage ?",
+   "a": "## الإجابة بالعربية\nيُشرع للمسافر في السفر أن يجمع بين الصلوات، وقد دلّت الأحاديث الواردة على مشروعية الجمع بين الظهر والعصر، وبين المغرب والعشاء في السفر. فقد ثبت أن النبي صلى الله عليه وسلم كان يجمع بين الظهر والعصر إذا كان على ظهر سير، ويجمع بين المغرب والعشاء، وهذا يدل على أن الجمع في السفر من السنن الثابتة التي فعلها النبي صلى الله عليه وسلم.\n\nكما ورد في حديث آخر أن النبي صلى الله عليه وسلم جمع بين المغرب والعشاء في مزدلفة، حيث صلى المغرب ثلاثاً والعشاء ركعتين، وهذا يبيّن كيفية الجمع في السفر، وأن المغرب تُصلى ثلاثاً والعشاء ركعتين.\n\nأما فيما يتعلق بعدد الإقامات، فقد ورد أن النبي صلى الله عليه وسلم جمع بين المغرب والعشاء في بعض المواضع بإقامة واحدة، وفي موضع آخر بإقامة لكل صلاة، وهذا يدل على أن الأمر واسع، وأن كلا الأمرين جائز.\n\nوفيما يخص تحديد القبلة في السفر، فقد ورد أنه إذا اشتبهت القبلة في الليل المظلم، صلى كل رجل على حياله، ثم نزل قوله تعالى: ﴿فأينما تولوا فثم وجه الله﴾، مما يدل على أن من اجتهد في طلب القبلة ولم يعرفها، فصلاته صحيحة.\n\n## Réponse en français\nIl est légiféré pour le voyageur de regrouper les prières pendant le voyage. Les hadiths fournis établissent la licéité du regroupement (jamʿ) entre le zuhr et le ʿasr, ainsi qu'entre le maghrib et le ʿishāʾ. En effet, le Prophète (sur lui la paix et le salut) regroupait ces prières lorsqu'il était en route, ce qui prouve que le regroupement en voyage est une pratique établie et confirmée.\n\nUn autre hadith précise la modalité de ce regroupement : à Muzdalifah, le Prophète (sur lui la paix et le salut) a regroupé le maghrib et le ʿishāʾ, en accomplissant le maghrib en trois unités et le ʿishāʾ en deux unités. Cela montre que le maghrib reste toujours de trois rakʿāt et le ʿishāʾ de deux rakʿāt en voyage.\n\nConcernant les appels à la prière (iqāmah), les hadiths montrent deux pratiques : une fois avec une seule iqāmah pour les deux prières, et une autre fois avec une iqāmah pour chaque prière, sans prières surérogatoires entre elles. Cela indique que les deux manières sont permises et que la question est souple.\n\nEnfin, en ce qui concerne la direction de la prière (qibla) en voyage, un hadith rapporte que lors d'une nuit obscure où les compagnons ne savaient pas où se trouvait la qibla, chacun pria dans sa direction estimée, et le verset « Où que vous vous tourniez se trouve le Visage d'Allah » (Coran 2/115) fut révélé. Cela établit que celui qui fait un effort de recherche (ijtihād) pour déterminer la qibla et prie selon son estimation, sa prière est valide.\n\n## الأدلة — Preuves utilisées\n- Hadith n°5323 (Sahih al-Bukhari, authentique) : établit que le Prophète regroupait le zuhr avec le ʿasr et le maghrib avec le ʿishāʾ en voyage, fondant ainsi la licéité du regroupement en voyage.\n- Hadith n°10623 (Sahih Muslim, authentique) : précise la modalité du regroupement à Muzdalifah — maghrib en trois rakʿāt et ʿishāʾ en deux rakʿāt avec une seule iqāmah.\n- Hadith n°7187 (Al-Bukhari et Muslim, authentique) : montre une autre modalité du regroupement avec une iqāmah pour chaque prière, sans prières surérogatoires entre elles, indiquant la souplesse de la pratique.\n- Hadith n°10641 (At-Tirmidhî et Ibn Mâjah, bon) : établit que celui qui prie en voyage sans pouvoir déterminer la qibla, en faisant un effort d'estimation, sa prière est valide, appuyé par le verset coranique.",
+   "used_sids": [
+    5323,
+    10623,
+    7187,
+    10641
+   ],
+   "model": "deepseek-v4-flash"
+  },
+  {
+   "ts": 1786386175.2458615,
+   "q": "Quelle est la règle concernant la prière en voyage ?",
+   "a": "## الإجابة بالعربية\n\nيُشرع للمسافر في السفر أن يجمع بين الصلوات، وقد دلّت الأحاديث الواردة على مشروعية الجمع بين الظهر والعصر، وبين المغرب والعشاء في السفر. فقد ثبت أن النبي صلى الله عليه وسلم كان يجمع بين الظهر والعصر إذا كان على ظهر سير، ويجمع بين المغرب والعشاء. وهذا يدل على أن الجمع في السفر من السنن الثابتة التي فعلها النبي صلى الله عليه وسلم.\n\nكما ورد في حديث ابن عمر أن النبي صلى الله عليه وسلم جمع بين المغرب والعشاء بجمع، فصلى المغرب ثلاثاً والعشاء ركعتين، وهذا يبين كيفية الجمع في السفر، وأن المغرب تصلى ثلاث ركعات والعشاء ركعتين. وفي حديث آخر عن ابن عمر أن النبي صلى الله عليه وسلم جمع بين المغرب والعشاء، لكل واحدة منهما إقامة، ولم يسبح بينهما ولا على إثر واحدة منهما، وهذا يوضح صفة الجمع وأنه لا تطوع بين الصلاتين المجموعتين.\n\nأما فيما يتعلق بتحديد القبلة في السفر، فقد ورد حديث عامر بن ربيعة أنهم كانوا مع النبي صلى الله عليه وسلم في سفر في ليلة مظلمة، فلم يدر أين القبلة، فصلى كل رجل منهم على حياله، فنزل قوله تعالى: ﴿فأينما تولوا فثم وجه الله﴾، وهذا يدل على أن من اشتبهت عليه القبلة في السفر ولم يستطع تحديدها، صلى حيث يظن، وصلاته صحيحة.\n\n## Réponse en français\n\nIl est légiféré pour le voyageur de regrouper les prières pendant le voyage. Les hadiths fournis établissent la licéité du regroupement (jamʿ) entre le zuhr et le ʿaṣr, et entre le maghrib et le ʿishāʾ. En effet, le Prophète (sur lui la paix et le salut) regroupait ces prières lorsqu'il était en route, ce qui prouve que le regroupement en voyage est une pratique établie et confirmée.\n\nLe hadith d'Ibn ʿUmar précise la manière de procéder : le Prophète a regroupé le maghrib et le ʿishāʾ à Muzdalifah, en priant le maghrib en trois unités et le ʿishāʾ en deux unités. Un autre hadith du même compagnon indique que lors de ce regroupement, un appel à la prière (iqāmah) était fait pour chacune des deux prières, sans prières surérogatoires entre elles ni après. Cela montre la forme pratique du regroupement en voyage.\n\nQuant à la direction de la prière (qibla) en voyage, le hadith de ʿĀmir ibn Rabīʿah rapporte que lors d'une nuit obscure, les compagnons ne savaient pas où se trouvait la qibla et chacun pria selon son estimation. Le verset fut alors révélé : « Où que vous vous tourniez se trouve le Visage d'Allah » (Coran 2:115). Ceci indique que celui qui ne peut déterminer la qibla en voyage prie selon son estimation et sa prière est valide.\n\n## الأدلة — Preuves utilisées\n\n- Hadith n°5323 (Sahih al-Bukhari, authentique) : établit que le Prophète regroupait le zuhr avec le ʿaṣr et le maghrib avec le ʿishāʾ en voyage, fondant ainsi la licéité du regroupement en voyage.\n- Hadith n°10623 (Sahih Muslim, authentique) : précise la forme du regroupement à Muzdalifah — maghrib en trois unités et ʿishāʾ en deux, avec une seule iqāmah.\n- Hadith n°7187 (Al-Bukhari et Muslim, authentique) : détaille que chaque prière regroupée avait sa propre iqāmah, sans prières surérogatoires entre elles ni après.\n- Hadith n°10641 (At-Tirmidhî et Ibn Mâjah, bon) : montre que celui qui ignore la direction de la qibla en voyage prie selon son estimation, et que sa prière est valide, appuyé par le verset coranique.",
+   "used_sids": [
+    5323,
+    10623,
+    7187,
+    10641
+   ],
+   "model": "deepseek-v4-flash"
+  },
+  {
+   "ts": 1786469427.659371,
+   "q": "Quelle est la regle concernant la priere en voyage ?",
+   "a": "## الإجابة بالعربية\nيُشرع للمسافر الجمع بين الصلوات، كما دلّ حديث ابن عباس على أن النبي ﷺ كان يجمع بين الظهر والعصر، وبين المغرب والعشاء في السفر. ويُستحب قصر الصلاة الرباعية في السفر، كما في حديث ابن عمر في جمع المغرب والعشاء بمزدلفة، حيث صلّى المغرب ثلاثاً والعشاء ركعتين. ويُشترط في الجمع أن يكون في السفر، مع إقامة لكل صلاة، كما في حديث ابن عمر الآخر. وإذا اشتبهت القبلة في السفر، صلّى كل واحد على حاله، ولا إعادة عليه، لقوله تعالى: ﴿فأينما تولوا فثم وجه الله﴾.\n\n## Réponse en français\nEn voyage, il est légiféré de regrouper les prières : le hadith d'Ibn 'Abbâs montre que le Prophète ﷺ regroupait Dhuhr avec 'Asr, et Maghrib avec 'Ishâ', lorsqu'il était en route. Le hadith d'Ibn 'Umar précise la forme : à Muzdalifah, il pria Maghrib en trois rak'ât et 'Ishâ' en deux, avec un appel à la prière pour chacune. Le regroupement est donc permis en voyage, avec une iqâma pour chaque prière. En cas d'obscurité empêchant de déterminer la qibla, chacun prie dans sa direction, sans devoir refaire la prière, comme l'indique le hadith de 'Âmir ibn Rabî'ah.\n\n## الأدلة — Preuves utilisées\n- Hadith n°5323 (Sahih al-Bukhari, authentique) : établit la légitimité du regroupement entre Dhuhr et 'Asr, et entre Maghrib et 'Ishâ', en voyage.\n- Hadith n°10623 (Sahih Muslim, authentique) : précise la forme du regroupement à Muzdalifah, avec Maghrib en trois rak'ât et 'Ishâ' en deux.\n- Hadith n°7187 (Sahih al-Bukhari et Muslim, authentique) : confirme que chaque prière a sa propre iqâma lors du regroupement, sans prière surérogatoire entre elles.\n- Hadith n°10641 (Sunan at-Tirmidhî et Ibn Mâjah, bon) : montre qu'en cas d'ignorance de la qibla en voyage, la prière est valide sans refaire, appuyé par le verset coranique.",
+   "used_sids": [
+    5323,
+    10623,
+    7187,
+    10641
+   ],
+   "model": "deepseek-v4-flash"
+  },
+  {
+   "ts": 1786469599.68887,
+   "q": "Quelle est la regle concernant la priere en voyage ?",
+   "a": "## الإجابة بالعربية\nيُشرع للمسافر الجمع بين الصلوات، كما دلّ حديث ابن عباس على أن النبي ﷺ كان يجمع بين الظهر والعصر، وبين المغرب والعشاء في السفر إذا كان على ظهر سير. ويُستحب قصر الصلاة الرباعية في السفر، كما في حديث ابن عمر في جمع المغرب والعشاء بمزدلفة، حيث صلّى المغرب ثلاثاً والعشاء ركعتين. ويُشترط أن تكون كل صلاة بإقامة مستقلة، كما في حديث ابن عمر الآخر الذي بيّن أن لكل واحدة منهما إقامة، دون تطوع بينهما. وإذا اشتبهت القبلة في السفر، صلّى كل واحد على حاله، ثم نزل قوله تعالى: ﴿فأينما تولوا فثم وجه الله﴾، مما يدل على جواز الاجتهاد في تحديد القبلة عند العجز عن معرفتها.\n\n## Réponse en français\nLe voyageur a le droit de regrouper les prières : le hadith d'Ibn ‘Abbâs montre que le Prophète ﷺ regroupait le zuhr avec le ‘asr, et le maghrib avec le ‘ishâ’, lorsqu'il était en route. Le hadith d'Ibn ‘Umar précise la forme du regroupement à Muzdalifah : maghrib en trois rak‘ât et ‘ishâ’ en deux, chaque prière étant précédée de sa propre iqâma, sans prière surérogatoire entre elles. En cas d'obscurité empêchant de déterminer la qibla, chacun pria selon son effort personnel, et le verset « Où que vous vous tourniez, là est la Face d'Allah » fut révélé, autorisant l'ijtihâd dans cette situation. Ces hadiths établissent ensemble la légitimité du regroupement et de l'assouplissement des règles de la prière en voyage.\n\n## الأدلة — Preuves utilisées\n- Hadith n°5323 (Sahih al-Bukhari, authentique) : prouve que le Prophète ﷺ regroupait les prières en voyage lorsqu'il était en route.\n- Hadith n°10623 (Sahih Muslim, authentique) : montre la forme du regroupement à Muzdalifah, avec maghrib en trois rak‘ât et ‘ishâ’ en deux.\n- Hadith n°7187 (Al-Bukhari et Muslim, authentique) : précise que chaque prière avait sa propre iqâma, sans prière surérogatoire entre elles.\n- Hadith n°10641 (At-Tirmidhî et Ibn Mâjah, bon) : établit la validité de la prière selon l'effort personnel quand la qibla est inconnue en voyage.",
+   "used_sids": [
+    5323,
+    10623,
+    7187,
+    10641
+   ],
+   "model": "deepseek-v4-flash"
+  },
+  {
+   "ts": 1786471349.601405,
+   "q": "Quelle est la règle concernant l'ablution avant la prière ?",
+   "a": "## الإجابة بالعربية\nالوضوء شرط لصحة الصلاة، فلا تصح الصلاة بدونه، كما أن ذكر اسم الله عند الوضوء مطلوب. يجب إتمام الوضوء وإيصال الماء لجميع الأعضاء، فمن ترك موضعًا كظفر قدمه أعاد الوضوء. يُستحب إحسان الوضوء، فيغفر الله به الذنوب السابقة، وتكون الصلاة والمشي للمسجد نافلة. يشرع الوضوء مرة أو مرتين أو ثلاثًا، فالكل جائز، والأفضل ثلاثًا.\n\n## Réponse en français\nL'ablution est une condition de validité de la prière : pas de prière sans ablution, et l'évocation du Nom d'Allah y est requise. Il faut la compléter en atteignant toutes les parties ; celui qui omet un endroit (ex. un ongle) doit la refaire. Bien accomplir l'ablution efface les péchés antérieurs et rend la prière et la marche vers la mosquée surérogatoires. On peut la faire une, deux ou trois fois ; le triple est préférable.\n\n## الأدلة — Preuves utilisées\n- Hadith n°8384 (Abû Dâwud, Ibn Mâjah, Aḥmad, authentique) : l'ablution est obligatoire pour la validité de la prière, et le fait d'y mentionner le Nom d'Allah est exigé.\n- Hadith n°8386 (Muslim, authentique d'après ses supports) : l'ablution doit couvrir chaque partie ; négliger un endroit (ongle) impose de la recommencer.\n- Hadith n°6264 (Muslim, authentique) : l'ablution parfaite efface les péchés antérieurs et fait de la prière et du trajet vers la mosquée une œuvre surérogatoire.\n- Hadith n°65081 (Al-Bukhârî, authentique) : le Prophète a parfois fait ses ablutions en lavant chaque membre une seule fois, ce qui est permis.\n- Hadith n°65082 (Al-Bukhârî, authentique) : il les a aussi faites deux fois, montrant la flexibilité ; le triple reste la pratique la plus complète.",
+   "used_sids": [
+    8384,
+    8386,
+    6264,
+    65081,
+    65082
+   ],
+   "model": "deepseek-v4-flash"
+  }
+ ],
+ "theme_prefs": {},
+ "validations": []
+}

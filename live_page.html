@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Agent Fiqh — Hadiths & Jurisprudence</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#f4efe6;--card:#fffdf8;--ink:#2b2118;--accent:#0e7c5a;--gold:#c9a227;}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(135deg,#123c2a,#0e7c5a);color:#fff;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header h1{margin:0;font-size:22px}
+.badge{background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;font-size:13px}
+nav{display:flex;gap:8px;padding:12px 24px;background:#fff;border-bottom:1px solid #e5dccb}
+nav button{border:none;background:none;padding:8px 16px;font-size:15px;cursor:pointer;border-radius:8px;color:var(--ink);font-weight:600}
+nav button.active{background:var(--accent);color:#fff}
+main{padding:20px 24px;max-width:1200px;margin:0 auto}
+.panel{display:none}
+.panel.active{display:block}
+.card{background:var(--card);border:1px solid #e5dccb;border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+input[type=text],select{font-size:15px;padding:8px 12px;border:1px solid #cbbfa8;border-radius:8px;background:#fff}
+button.primary{background:var(--accent);color:#fff;border:none;padding:10px 18px;border-radius:8px;font-size:15px;cursor:pointer;font-weight:600}
+button.primary:disabled{opacity:.5;cursor:wait}
+button.ghost{background:#fff;border:1px solid var(--accent);color:var(--accent);padding:8px 14px;border-radius:8px;cursor:pointer;font-weight:600}
+.tag{display:inline-block;background:#f0e8d8;border-radius:6px;padding:2px 8px;font-size:12px;margin:2px}
+.hadith{border:1px solid #e5dccb;border-left:4px solid var(--gold);border-radius:8px;padding:12px;margin:8px 0;background:#fff}
+.hadith h4{margin:0 0 6px;font-size:15px}
+.ar{font-family:'Amiri','Scheherazade New','Traditional Arabic',serif;direction:rtl;font-size:20px;line-height:1.9;color:#1c3a2a}
+.fr{font-size:14px;color:#444;margin-top:6px}
+.ref{font-size:12px;color:#7a6f5c;margin-top:4px}
+.answer{background:#f0faf4;border:1px solid #bfe3d2;border-radius:12px;padding:18px;white-space:pre-wrap;line-height:1.7;font-size:15px}
+.loading{opacity:.5;pointer-events:none}
+.pagination{display:flex;gap:8px;align-items:center;margin-top:10px}
+.cat{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 10px;border:1px solid #e5dccb;border-radius:8px;margin:6px 0;background:#fff}
+.cat .meta{font-size:13px;color:#7a6f5c}
+textarea{width:100%;font-size:15px;padding:12px;border:1px solid #cbbfa8;border-radius:8px;min-height:90px;font-family:inherit}
+.small{font-size:12px;color:#7a6f5c}
+</style></head><body>
+<header><h1>☪ Agent Fiqh — Jurisprudence par les hadiths</h1>
+<div class="row"><span class="badge" id="statBadge">Chargement…</span></div></header>
+<nav>
+<button class="active" data-p="select" onclick="show('select')">📚 Sélection des hadiths</button>
+<button data-p="ask" onclick="show('ask')">❓ Poser une question</button>
+</nav>
+<main>
+<div id="panel-select" class="panel active">
+  <div class="card">
+    <div class="row" style="justify-content:space-between">
+      <div class="row">
+        <input type="text" id="search" placeholder="🔍 Rechercher un hadith (FR/AR)…" style="width:320px" oninput="debounce(loadHadiths,300)()">
+        <select id="catFilter" onchange="loadHadiths(1)"><option value="">Toutes les catégories</option></select>
+      </div>
+      <button class="ghost" onclick="clearSelection()">Décocher tout</button>
+    </div>
+  </div>
+  <div id="catlist" class="card"></div>
+  <div id="hlist"></div>
+  <div id="pager" class="pagination"></div>
+</div>
+<div id="panel-ask" class="panel">
+  <div class="card">
+    <h3 style="margin-top:0">Posez une question de jurisprudence</h3>
+    <textarea id="question" placeholder="Ex : Comment faire les ablutions avant la prière ? / ما هي شروط صحة الوضوء؟"></textarea>
+    <div class="row" style="margin-top:10px">
+      <input type="text" id="llmModel" value="qwen3:1.7b" placeholder="Modèle Ollama" style="width:180px">
+      <label class="small"><input type="checkbox" id="useLlm" checked> Utiliser le LLM (Ollama)</label>
+      <button class="primary" id="askBtn" onclick="ask()">💬 Obtenir la réponse</button>
+    </div>
+    <div class="small" id="askInfo"></div>
+  </div>
+  <div id="askResult"></div>
+</div>
+</main>
+<script>
+let curPage=1, perPage=20;
+function $(id){return document.getElementById(id)}
+function show(p){
+  document.querySelectorAll('.panel').forEach(x=>x.classList.remove('active'));
+  document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));
+  $('panel-'+p).classList.add('active');
+  document.querySelector(`nav button[data-p=${p}]`).classList.add('active');
+  if(p==='select'){loadStats();loadCats();loadHadiths(1);}
+}
+async function j(url,opt){const r=await fetch(url,opt);return r.json()}
+async function loadStats(){
+  const s=await j('/api/stats');
+  $('statBadge').textContent=`📖 ${s.total} hadiths collectés — ☑ ${s.selected} autorisés`;
+}
+async function loadCats(){
+  const cats=await j('/api/categories');
+  const sel=$('catFilter');
+  const old=sel.value;
+  sel.innerHTML='<option value="">Toutes les catégories</option>'+cats.map(c=>`<option value="${c.category_id}">${c.category_fr} (${c.selected}/${c.total})</option>`).join('');
+  sel.value=old;
+  $('catlist').innerHTML=cats.map(c=>`<div class="cat"><div><strong>${c.category_fr}</strong> <div class="meta">${c.selected}/${c.total} autorisés</div></div>
+    <button class="ghost" onclick="toggleCat('${c.category_id}',${c.selected===c.total?'false':'true'})">${c.selected===c.total?'Décocher tout':'Tout cocher'}</button></div>`).join('');
+}
+let debTimer;
+function debounce(fn,ms){return function(){clearTimeout(debTimer);debTimer=setTimeout(fn,ms)}}
+async function loadHadiths(page){
+  curPage=page||1;
+  const q=$('search').value, cat=$('catFilter').value;
+  const d=await j(`/api/hadiths?category=${encodeURIComponent(cat)}&q=${encodeURIComponent(q)}&page=${curPage}`);
+  $('hlist').innerHTML=d.items.map(h=>`
+    <div class="hadith">
+      <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer">
+        <input type="checkbox" ${h.checked?'checked':''} onchange="toggle('${h.sid}',this.checked)" style="width:18px;height:18px;margin-top:6px">
+        <div style="flex:1">
+          <h4>${h.title_fr||'—'} <span class="tag">${h.category_fr}</span> <span class="tag">n°${h.sid}</span></h4>
+          <div class="ar">${h.text_ar||''}</div>
+          <div class="fr">${(h.text_fr||'').slice(0,400)}…</div>
+          <div class="ref">Réf : ${h.references_ar||h.grading_fr||''}</div>
+        </div>
+      </label>
+    </div>`).join('')||'<div class="card">Aucun hadith trouvé.</div>';
+  const pages=Math.max(1,Math.ceil(d.total/perPage));
+  $('pager').innerHTML=`<button class="ghost" ${curPage<=1?'disabled':''} onclick="loadHadiths(${curPage-1})">←</button>
+    <span class="small">Page ${curPage}/${pages} — ${d.total} résultats</span>
+    <button class="ghost" ${curPage>=pages?'disabled':''} onclick="loadHadiths(${curPage+1})">→</button>`;
+  loadStats();
+}
+async function toggle(sid,checked){
+  await j('/api/select',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sid,checked})});
+  loadStats();
+}
+async function toggleCat(cat,checked){
+  await j('/api/select',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({category_id:cat,checked})});
+  loadCats();loadHadiths(curPage);loadStats();
+}
+async function clearSelection(){
+  const cats=await j('/api/categories');
+  for(const c of cats){await j('/api/select',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({category_id:c.category_id,checked:false})});}
+  loadCats();loadHadiths(1);loadStats();
+}
+async function ask(){
+  const q=$('question').value.trim();
+  if(!q){alert('Écrivez une question d'abord.');return}
+  const btn=$('askBtn');btn.disabled=true;btn.classList.add('loading');
+  $('askResult').innerHTML='<div class="card">Recherche des hadiths pertinents…</div>';
+  const d=await j('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({question:q,use_llm:$('useLlm').checked,llm_model:$('llmModel').value,k:5})});
+  btn.disabled=false;btn.classList.remove('loading');
+  if(d.error){$('askResult').innerHTML=`<div class="card" style="color:#a33">${d.error}</div>`;return}
+  let html=`<div class="card"><h3 style="margin-top:0">💬 Réponse</h3><div class="answer">${esc(d.response||'(mode recherche uniquement)')}</div>
+    <div class="small">Basée sur ${d.retrieved.length} hadiths autorisés (${d.selected_indexed} indexés).</div></div>`;
+  if(d.retrieved.length){
+    html+='<div class="card"><h3>📜 Hadiths utilisés</h3>'+d.retrieved.map(r=>`
+      <div class="hadith"><h4>${esc(r.title||'')} <span class="tag">${r.category}</span> <span class="tag">pertinence ${r.score.toFixed(2)}</span></h4>
+      <div class="ar">${esc(r.text_ar||'')}</div><div class="fr">${esc(r.text_fr||'')}</div>
+      <div class="ref">Réf : ${esc(r.references||'')}</div></div>`).join('')+'</div>';
+  }
+  html+=`<details class="card"><summary class="small">Voir le prompt envoyé au LLM</summary><pre class="small" style="white-space:pre-wrap">${esc(d.prompt)}</pre></details>`;
+  $('askResult').innerHTML=html;
+  $('askInfo').textContent='';
+}
+function esc(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+loadStats();loadCats();loadHadiths(1);
+</script></body></html>

@@ -1,0 +1,1138 @@
+{
+  "_comment": "Configuration déclarative des thèmes et sous-thèmes du moteur RAG. Chaque catégorie du corpus peut définir : detect_fr/detect_ar (mots-clés qui déclenchent la catégorie), query_expand (expansion BM25), subtopics (sous-thèmes discriminants). Le moteur détecte le sous-thème de la question et aligne le score des hadiths : +1 par terme du sous-thème présent dans le hadith, -1 par terme des sous-thèmes concurrents de la même catégorie. Modifiez ce fichier pour ajouter des thèmes/sous-thèmes, sans toucher au code.",
+  "alpha": 0.25,
+  "categories": {
+    "La Purification": {
+      "detect_fr": [
+        "ablution",
+        "wudu",
+        "wudhu",
+        "purification",
+        "ghusl",
+        "toilette rituelle",
+        "tayammum",
+        "janaba",
+        "impurete"
+      ],
+      "detect_ar": [
+        "وضو",
+        "طهار",
+        "توضا",
+        "غسل",
+        "اغتسل",
+        "تيمم",
+        "جناب"
+      ],
+      "query_expand": [
+        "ablution",
+        "wudu",
+        "purification",
+        "وضو",
+        "طهار",
+        "توضا",
+        "غسل"
+      ],
+      "subtopics": {
+        "wudu (ablutions mineures)": [
+          "وضو",
+          "توضا"
+        ],
+        "ghusl (grandes ablutions)": [
+          "جناب",
+          "اغتسل",
+          "جنب"
+        ],
+        "tayammum (ablution sèche)": [
+          "تيمم",
+          "صعيد"
+        ],
+        "mash sur les khuffs": [
+          "خف",
+          "خفين"
+        ]
+      }
+    },
+    "La Priere": {
+      "detect_fr": [
+        "priere",
+        "prier",
+        "salat",
+        "salah",
+        "rak'a",
+        "rak'ah",
+        "adhan",
+        "imam",
+        "prosternation",
+        "sujud",
+        "fajr",
+        "dhuhr",
+        "asr",
+        "maghrib",
+        "isha",
+        "vendredi"
+      ],
+      "detect_ar": [
+        "صلا",
+        "صلو",
+        "صلي",
+        "ركع",
+        "سجد",
+        "اذان",
+        "امام",
+        "جمعه",
+        "خطبه"
+      ],
+      "query_expand": [
+        "priere",
+        "prier",
+        "salat",
+        "صلا",
+        "صلو",
+        "ركع",
+        "سجد",
+        "اذان"
+      ],
+      "subtopics": {
+        "prieres prescrites (les cinq)": [
+          "فرائض",
+          "خمس",
+          "فجر",
+          "ظهر",
+          "عصر",
+          "مغرب",
+          "عشاء",
+          "fajr",
+          "dhuhr",
+          "asr",
+          "maghrib",
+          "isha",
+          "cinq prieres",
+          "priere de l'aube",
+          "priere de midi",
+          "priere de l'apres-midi",
+          "priere du coucher",
+          "priere de la nuit"
+        ],
+        "adhan (appel a la priere)": [
+          "اذان",
+          "اقام",
+          "موذن",
+          "adhan",
+          "appel a la priere",
+          "iqama",
+          "muezzin"
+        ],
+        "priere en groupe (jama'ah)": [
+          "جماعه",
+          "امام",
+          "jama'ah",
+          "jamaah",
+          "imam",
+          "en groupe",
+          "derriere l'imam"
+        ],
+        "description et rak'ahs": [
+          "ركع",
+          "سجد",
+          "تكبير",
+          "قيام",
+          "تشهد",
+          "تسليم",
+          "raka",
+          "rak'a",
+          "rak'ah",
+          "prosternation",
+          "inclinaison",
+          "tachahud"
+        ],
+        "prieres surerogatoires": [
+          "تطوع",
+          "نافل",
+          "تراويح",
+          "surérogatoire",
+          "nafil",
+          "tatawou",
+          "tarawih",
+          "witir"
+        ],
+        "priere du vendredi (jum'ah)": [
+          "جمعه",
+          "خطبه",
+          "vendredi",
+          "jum'ah",
+          "jumah",
+          "khutba",
+          "prêche"
+        ]
+      }
+    },
+    "Le Jeune": {
+      "detect_fr": [
+        "jeune",
+        "jeuner",
+        "ramadan",
+        "sawm",
+        "siyam",
+        "aïd",
+        "aïd al-fitr",
+        "aïd al-adha",
+        "ashura",
+        "jeûne",
+        "jeûner"
+      ],
+      "detect_ar": [
+        "صوم",
+        "صيام",
+        "صام",
+        "رمضان",
+        "فطر",
+        "عاشور",
+        "اعتكاف"
+      ],
+      "query_expand": [
+        "jeune",
+        "jeuner",
+        "ramadan",
+        "صوم",
+        "صيام",
+        "رمضان",
+        "فطر"
+      ],
+      "subtopics": {
+        "jeune du mois de ramadan": [
+          "رمضان",
+          "ramadan",
+          "jeune du mois",
+          "jeune obligatoire"
+        ],
+        "jeune surerogatoire": [
+          "تطوع",
+          "نافل",
+          "عاشور",
+          "اثنين",
+          "خميس",
+          "surérogatoire",
+          "nafil",
+          "ashura",
+          "lundi",
+          "jeudi",
+          "جمعة",
+          "جمعه",
+          "vendredi"
+        ],
+        "rupture du jeune (iftar)": [
+          "فطر",
+          "افطر",
+          "سحور",
+          "iftar",
+          "rupture",
+          "suhur",
+          "sahur"
+        ],
+        "exemptions et rattrapage": [
+          "رخص",
+          "مريض",
+          "مسافر",
+          "قضاء",
+          "exemption",
+          "malade",
+          "voyageur",
+          "rattrapage",
+          "qada"
+        ],
+        "retraite spirituelle (i'tikaf)": [
+          "اعتكاف",
+          "i'tikaf",
+          "itikaf",
+          "retraite spirituelle"
+        ]
+      }
+    },
+    "L'Impot legal (Zakat)": {
+      "detect_fr": [
+        "zakat",
+        "zakah",
+        "aumone",
+        "aumône",
+        "impot legal",
+        "sadaqa",
+        "sadaqah",
+        "charite",
+        "charité",
+        "dime"
+      ],
+      "detect_ar": [
+        "زكا",
+        "زكوه",
+        "صدق",
+        "صدقه",
+        "خمس"
+      ],
+      "query_expand": [
+        "zakat",
+        "zakah",
+        "aumone",
+        "صدق",
+        "زكا",
+        "زكوه"
+      ],
+      "subtopics": {
+        "zakat obligatoire": [
+          "زكا",
+          "زكوه",
+          "فرض",
+          "zakat",
+          "zakah",
+          "obligatoire"
+        ],
+        "aumone volontaire (sadaqa)": [
+          "صدق",
+          "صدقه",
+          "sadaqa",
+          "sadaqah",
+          "aumone volontaire",
+          "charite"
+        ],
+        "beneficiaires de la zakat": [
+          "فقير",
+          "مسكين",
+          "غارم",
+          "ابن السبيل",
+          "beneficiaire",
+          "pauvre",
+          "necessiteux"
+        ]
+      }
+    },
+    "Le Pelerinage et la 'umrah": {
+      "detect_fr": [
+        "pelerinage",
+        "pèlerinage",
+        "hajj",
+        "umrah",
+        "umra",
+        "mecque",
+        "la mecque",
+        "kaaba",
+        "ka'ba",
+        "arafat",
+        "mina",
+        "ihram",
+        "tawaf",
+        "sa'i",
+        "sacrifice"
+      ],
+      "detect_ar": [
+        "حج",
+        "عمره",
+        "مكه",
+        "كعب",
+        "عرف",
+        "منى",
+        "احرام",
+        "طواف",
+        "سعي",
+        "اضحيه",
+        "ذبح"
+      ],
+      "query_expand": [
+        "pelerinage",
+        "hajj",
+        "umrah",
+        "حج",
+        "عمره",
+        "مكه",
+        "طواف",
+        "احرام"
+      ],
+      "subtopics": {
+        "rituels du hajj": [
+          "حج",
+          "عرف",
+          "منى",
+          "طواف",
+          "سعي",
+          "hajj",
+          "arafat",
+          "mina",
+          "tawaf",
+          "sa'i"
+        ],
+        "umrah": [
+          "عمره",
+          "umrah",
+          "umra"
+        ],
+        "etat de sacralisation (ihram)": [
+          "احرام",
+          "ihram",
+          "sacralisation"
+        ],
+        "sacrifice (udhiyah)": [
+          "اضحيه",
+          "ذبح",
+          "نحر",
+          "sacrifice",
+          "udhiyah",
+          "adha"
+        ]
+      }
+    },
+    "La jurisprudence de la famille": {
+      "detect_fr": [
+        "mariage",
+        "divorce",
+        "repudiation",
+        "heritage",
+        "héritage",
+        "succession",
+        "garde",
+        "allaitement",
+        "nikah",
+        "talaq",
+        "khul",
+        "viduite",
+        "viduité",
+        "fiancailles",
+        "dot",
+        "mahr",
+        "polygamie",
+        "enfant",
+        "nouveau-ne",
+        "nouveau-né"
+      ],
+      "detect_ar": [
+        "نكاح",
+        "زواج",
+        "طلاق",
+        "خلع",
+        "ميراث",
+        "ارث",
+        "حضان",
+        "رضاع",
+        "عدة",
+        "صداق",
+        "مهر",
+        "ولي"
+      ],
+      "query_expand": [
+        "mariage",
+        "divorce",
+        "heritage",
+        "نكاح",
+        "زواج",
+        "طلاق",
+        "ميراث",
+        "حضان",
+        "رضاع"
+      ],
+      "subtopics": {
+        "mariage (nikah)": [
+          "نكاح",
+          "زواج",
+          "صداق",
+          "مهر",
+          "ولي",
+          "mariage",
+          "nikah",
+          "dot",
+          "mahr",
+          "fiancailles"
+        ],
+        "divorce et repudiation (talaq)": [
+          "طلاق",
+          "خلع",
+          "divorce",
+          "repudiation",
+          "talaq",
+          "khul"
+        ],
+        "heritage et succession": [
+          "ميراث",
+          "ارث",
+          "heritage",
+          "succession",
+          "legs"
+        ],
+        "garde des enfants (hadhanah)": [
+          "حضان",
+          "garde",
+          "hadhanah",
+          "garde de l'enfant"
+        ],
+        "allaitement (rada')": [
+          "رضاع",
+          "allaitement",
+          "rada"
+        ],
+        "delai de viduite ('iddah)": [
+          "عدة",
+          "viduite",
+          "iddah",
+          "viduité"
+        ]
+      }
+    },
+    "La jurisprudence des transactions": {
+      "detect_fr": [
+        "transaction",
+        "commerce",
+        "vente",
+        "achat",
+        "pret",
+        "prêt",
+        "interet",
+        "intérêt",
+        "riba",
+        "usure",
+        "contrat",
+        "location",
+        "louer",
+        "partenariat",
+        "hypotheque",
+        "hypothèque",
+        "dette",
+        "creance",
+        "créance",
+        "affaire",
+        "business"
+      ],
+      "detect_ar": [
+        "بيع",
+        "شراء",
+        "ربا",
+        "قرض",
+        "اجاره",
+        "شرك",
+        "دين",
+        "معامل",
+        "تجاره",
+        "كسب"
+      ],
+      "query_expand": [
+        "transaction",
+        "commerce",
+        "vente",
+        "achat",
+        "بيع",
+        "شراء",
+        "ربا",
+        "قرض",
+        "معامل"
+      ],
+      "subtopics": {
+        "vente et achat": [
+          "بيع",
+          "شراء",
+          "بيع",
+          "vente",
+          "achat",
+          "commerce"
+        ],
+        "interet et usure (riba)": [
+          "ربا",
+          "interet",
+          "usure",
+          "riba",
+          "intérêt"
+        ],
+        "pret et dette": [
+          "قرض",
+          "دين",
+          "pret",
+          "dette",
+          "creance",
+          "prêt"
+        ],
+        "location et contrat": [
+          "اجاره",
+          "عقد",
+          "location",
+          "contrat",
+          "louer"
+        ]
+      }
+    },
+    "La jurisprudence des adorations": {
+      "detect_fr": [
+        "adoration",
+        "culte",
+        "invocation",
+        "dhikr",
+        "zikr",
+        "doua",
+        "dua",
+        "supplication",
+        "repentance",
+        "tawba",
+        "foi",
+        "iman",
+        "tawhid",
+        "unite de dieu",
+        "unité de dieu"
+      ],
+      "detect_ar": [
+        "عباد",
+        "ذكر",
+        "دعاء",
+        "توبه",
+        "توحيد",
+        "ايمان",
+        "تقوى"
+      ],
+      "query_expand": [
+        "adoration",
+        "invocation",
+        "dhikr",
+        "دعاء",
+        "ذكر",
+        "عباد",
+        "توحيد"
+      ],
+      "subtopics": {
+        "invocation (du'a)": [
+          "دعاء",
+          "invocation",
+          "dua",
+          "doua",
+          "supplication"
+        ],
+        "rappel de dieu (dhikr)": [
+          "ذكر",
+          "dhikr",
+          "zikr",
+          "rappel"
+        ],
+        "foi et tawhid": [
+          "توحيد",
+          "ايمان",
+          "foi",
+          "tawhid",
+          "iman",
+          "unite de dieu"
+        ],
+        "repentance (tawba)": [
+          "توبه",
+          "repentance",
+          "tawba"
+        ]
+      }
+    },
+    "Les aliments et les boissons": {
+      "detect_fr": [
+        "aliment",
+        "nourriture",
+        "boisson",
+        "manger",
+        "boire",
+        "viande",
+        "porc",
+        "alcool",
+        "vin",
+        "halal",
+        "haram",
+        "chasse",
+        "sacrifice",
+        "dhabiha",
+        "repas",
+        "jeuner"
+      ],
+      "detect_ar": [
+        "طعام",
+        "اكل",
+        "شرب",
+        "لحم",
+        "خنزير",
+        "خمر",
+        "حلال",
+        "حرام",
+        "صيد",
+        "ذبيح",
+        "شراب"
+      ],
+      "query_expand": [
+        "aliment",
+        "nourriture",
+        "boisson",
+        "manger",
+        "boire",
+        "طعام",
+        "اكل",
+        "شرب",
+        "حلال",
+        "حرام"
+      ],
+      "subtopics": {
+        "nourriture licite et illicite": [
+          "حلال",
+          "حرام",
+          "طعام",
+          "اكل",
+          "halal",
+          "haram",
+          "licite",
+          "illicite"
+        ],
+        "viande et sacrifice": [
+          "لحم",
+          "ذبيح",
+          "صيد",
+          "viande",
+          "sacrifice",
+          "chasse",
+          "dhabiha"
+        ],
+        "boissons et alcool": [
+          "شرب",
+          "خمر",
+          "شراب",
+          "boisson",
+          "alcool",
+          "vin"
+        ]
+      }
+    },
+    "Les funerailles": {
+      "detect_fr": [
+        "funerailles",
+        "funérailles",
+        "mort",
+        "deces",
+        "décès",
+        "enterrement",
+        "inhumation",
+        "lavage du mort",
+        "janaza",
+        "janazah",
+        "priere funeraire",
+        "prière funéraire",
+        "tombe",
+        "cimetiere",
+        "cimetière",
+        "deuil"
+      ],
+      "detect_ar": [
+        "جناز",
+        "موت",
+        "دفن",
+        "قبر",
+        "غسل الميت",
+        "كفن",
+        "عزاء"
+      ],
+      "query_expand": [
+        "funerailles",
+        "mort",
+        "deces",
+        "enterrement",
+        "جناز",
+        "موت",
+        "دفن",
+        "قبر"
+      ],
+      "subtopics": {
+        "lavage et linceul du mort": [
+          "غسل الميت",
+          "كفن",
+          "lavage du mort",
+          "linceul"
+        ],
+        "priere funeraire (janazah)": [
+          "جناز",
+          "priere funeraire",
+          "janaza",
+          "janazah"
+        ],
+        "inhumation et tombe": [
+          "دفن",
+          "قبر",
+          "inhumation",
+          "enterrement",
+          "tombe"
+        ],
+        "deuil et consolation": [
+          "عزاء",
+          "deuil",
+          "consolation"
+        ]
+      }
+    },
+    "Le Jihad": {
+      "detect_fr": [
+        "jihad",
+        "jihad",
+        "guerre sainte",
+        "combat",
+        "guerre",
+        "bataille",
+        "martyr",
+        "shahid",
+        "conquete",
+        "conquête",
+        "butin",
+        "tresor de guerre",
+        "trésor de guerre"
+      ],
+      "detect_ar": [
+        "جهاد",
+        "قتال",
+        "حرب",
+        "شهيد",
+        "غزوه",
+        "فتح",
+        "غنيم"
+      ],
+      "query_expand": [
+        "jihad",
+        "guerre",
+        "combat",
+        "جهاد",
+        "قتال",
+        "حرب",
+        "شهيد"
+      ],
+      "subtopics": {
+        "combat et guerre": [
+          "جهاد",
+          "قتال",
+          "حرب",
+          "combat",
+          "guerre",
+          "jihad"
+        ],
+        "martyr (shahid)": [
+          "شهيد",
+          "martyr",
+          "shahid"
+        ],
+        "butin et conquete": [
+          "غنيم",
+          "فتح",
+          "butin",
+          "conquete"
+        ]
+      }
+    },
+    "Les peines": {
+      "detect_fr": [
+        "peine",
+        "châtiment",
+        "chatiment",
+        "punition",
+        "hudud",
+        "had",
+        "lapidation",
+        "amputation",
+        "flagellation",
+        "sanction",
+        "correction",
+        "crime",
+        "delit",
+        "délit"
+      ],
+      "detect_ar": [
+        "حد",
+        "حدود",
+        "جلد",
+        "رجم",
+        "قطع",
+        "عقوب"
+      ],
+      "query_expand": [
+        "peine",
+        "punition",
+        "châtiment",
+        "حد",
+        "حدود",
+        "جلد",
+        "رجم",
+        "عقوب"
+      ],
+      "subtopics": {
+        "peines prescrites (hudud)": [
+          "حد",
+          "حدود",
+          "hudud",
+          "peine prescrite"
+        ],
+        "lapidation (rajm)": [
+          "رجم",
+          "lapidation",
+          "rajm"
+        ],
+        "flagellation et amputation": [
+          "جلد",
+          "قطع",
+          "flagellation",
+          "amputation"
+        ]
+      }
+    },
+    "Les crimes": {
+      "detect_fr": [
+        "crime",
+        "meurtre",
+        "homicide",
+        "assassinat",
+        "vol",
+        "brigandage",
+        "qisas",
+        "diyya",
+        "compensation",
+        "vengeance",
+        "blessure",
+        "dommage"
+      ],
+      "detect_ar": [
+        "قتل",
+        "جريم",
+        "سرق",
+        "قصاص",
+        "ديه",
+        "جرح",
+        "اعتداء"
+      ],
+      "query_expand": [
+        "crime",
+        "meurtre",
+        "vol",
+        "قتل",
+        "سرق",
+        "قصاص",
+        "ديه"
+      ],
+      "subtopics": {
+        "meurtre et homicide": [
+          "قتل",
+          "meurtre",
+          "homicide",
+          "assassinat"
+        ],
+        "vol et brigandage": [
+          "سرق",
+          "vol",
+          "brigandage"
+        ],
+        "qisas et diyya (compensation)": [
+          "قصاص",
+          "ديه",
+          "qisas",
+          "diyya",
+          "compensation",
+          "vengeance"
+        ]
+      }
+    },
+    "La medecine": {
+      "detect_fr": [
+        "medecine",
+        "médecine",
+        "maladie",
+        "guerison",
+        "guérison",
+        "traitement",
+        "remede",
+        "remède",
+        "roqya",
+        "ruqya",
+        "sante",
+        "santé",
+        "soin",
+        "medicament",
+        "médicament",
+        "malade"
+      ],
+      "detect_ar": [
+        "طب",
+        "دواء",
+        "مرض",
+        "شفاء",
+        "رقيه",
+        "علاج",
+        "صحه"
+      ],
+      "query_expand": [
+        "medecine",
+        "maladie",
+        "traitement",
+        "طب",
+        "دواء",
+        "مرض",
+        "شفاء",
+        "رقيه"
+      ],
+      "subtopics": {
+        "traitement et remede": [
+          "دواء",
+          "علاج",
+          "شفاء",
+          "traitement",
+          "remede",
+          "medicament"
+        ],
+        "roqya (incantation licite)": [
+          "رقيه",
+          "roqya",
+          "ruqya",
+          "incantation"
+        ],
+        "maladie et patience": [
+          "مرض",
+          "maladie",
+          "patience"
+        ]
+      }
+    },
+    "La justice": {
+      "detect_fr": [
+        "justice",
+        "juge",
+        "tribunal",
+        "arbitrage",
+        "temoignage",
+        "témoignage",
+        "serment",
+        "litige",
+        "differend",
+        "différend",
+        "verdict",
+        "jugement",
+        "equite",
+        "équité",
+        "plainte"
+      ],
+      "detect_ar": [
+        "قضاء",
+        "حكم",
+        "عدل",
+        "شهاد",
+        "يمين",
+        "خصوم",
+        "قاضي"
+      ],
+      "query_expand": [
+        "justice",
+        "juge",
+        "jugement",
+        "قضاء",
+        "حكم",
+        "عدل",
+        "شهاد"
+      ],
+      "subtopics": {
+        "jugement et arbitrage": [
+          "قضاء",
+          "حكم",
+          "قاضي",
+          "jugement",
+          "juge",
+          "arbitrage",
+          "verdict"
+        ],
+        "temoignage et serment": [
+          "شهاد",
+          "يمين",
+          "temoignage",
+          "serment"
+        ],
+        "equite et justice": [
+          "عدل",
+          "equite",
+          "justice",
+          "équité"
+        ]
+      }
+    },
+    "Les fondements de la jurisprudence": {
+      "detect_fr": [
+        "fondement",
+        "usul",
+        "usul al-fiqh",
+        "principe",
+        "fatwa",
+        "ijtihad",
+        "consensus",
+        "ijma",
+        "analogie",
+        "qiyas",
+        "source du droit",
+        "sourate",
+        "verset",
+        "coran",
+        "quran",
+        "sunnah",
+        "hadith"
+      ],
+      "detect_ar": [
+        "اصول",
+        "فقه",
+        "قاعد",
+        "اجتهاد",
+        "اجماع",
+        "قياس",
+        "فتوى",
+        "قران",
+        "سنه"
+      ],
+      "query_expand": [
+        "fondement",
+        "principe",
+        "fatwa",
+        "اصول",
+        "فقه",
+        "اجتهاد",
+        "اجماع",
+        "قياس"
+      ],
+      "subtopics": {
+        "sources du droit (coran, sunnah)": [
+          "قران",
+          "سنه",
+          "coran",
+          "quran",
+          "sunnah",
+          "source"
+        ],
+        "ijtihad et fatwa": [
+          "اجتهاد",
+          "فتوى",
+          "ijtihad",
+          "fatwa"
+        ],
+        "consensus et analogie": [
+          "اجماع",
+          "قياس",
+          "consensus",
+          "ijma",
+          "analogie",
+          "qiyas"
+        ]
+      }
+    },
+    "_exemple_pour_ajouter_d_autres_categories": {
+      "detect_fr": [
+        "mots-clés français"
+      ],
+      "detect_ar": [
+        "كلمات",
+        "مفتاحية",
+        "بالعربية"
+      ],
+      "query_expand": [
+        "mots",
+        "pour",
+        "bm25"
+      ],
+      "subtopics": {
+        "sous-thème A": [
+          "mot1",
+          "mot2"
+        ],
+        "sous-thème B": [
+          "mot3",
+          "mot4"
+        ]
+      }
+    }
+  }
+}
